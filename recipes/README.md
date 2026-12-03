@@ -21,3 +21,16 @@ Each section below is one Recipe. Copy the text under the heading.
 ## Lecture → study note
 
 > Turn this lecture into a study note organized by idea, not by time. Start with the single claim the lecture was built around. Quote definitions and formulas exactly as the professor said them. Add a short "worth memorizing" list, then a list of anything the professor flagged as testable or any deadlines mentioned. If the recording seems to cover only part of the class, say which part is missing.
+
+## Course → flashcards
+
+> Using the lectures I've selected, make flashcards for the terms, definitions, formulas and cause-and-effect links the professor covered. Put the most-stressed material first: anything the professor called important or testable, or came back to in more than one lecture. Format each card as "front | back", with the back in the professor's own wording, kept short. Only use what the lectures say; skip anything they don't cover.
+
+## Mock interview → debrief
+
+> This is a mock interview. For each question the interviewer asked, quote one sentence of my answer, rate it Strong / OK / Weak on structure (situation, action, result), specificity and length, and give one concrete fix. End with the top three things to improve across the whole interview.
+
+## Club meeting → member recap
+
+> Write a recap of this meeting to paste into our club group chat, under 120 words: what we decided, upcoming dates, and what members need to do. Leave out internal debate and anything said off the record. Then list every action item with its owner (write "Unassigned" if unclear).
+
