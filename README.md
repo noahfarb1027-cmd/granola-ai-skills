@@ -4,7 +4,7 @@ Four AI skills that turn your [Granola](https://granola.ai) meetings into action
 
 They connect to Granola through its MCP connector, so your AI assistant can read your meetings and then act on them in other tools.
 
-**Where they run:** built for and used daily in Claude (app and Claude Code). Also tested in ChatGPT: `granola-advice-library` (the others are untested there so far).
+**Where they run:** built for and used daily in Claude (app and Claude Code). All four have also been tried in ChatGPT against a real Granola account. Three run as written there; the CRM scan needs one change (see below).
 
 | Skill | What it does |
 |---|---|
@@ -31,7 +31,18 @@ Then just ask, for example: "scan my Granola into my CRM", "what advice have I g
 
 ## Using ChatGPT or Gemini?
 
-Granola's MCP also connects to other assistants, and these skills are plain-English instructions. `granola-advice-library` has been tested in ChatGPT and works. The other skills should carry over too, but they haven't been tested there yet:
+Granola's MCP also connects to other assistants, and these skills are plain-English instructions. Here's how each one did in ChatGPT:
+
+| Skill | In ChatGPT |
+|---|---|
+| `granola-advice-library` | Works as written. |
+| `granola-folder-notes` | Works as written. |
+| `granola-lecture-notes` | Works. It also caught a lecture with a fragmented transcript and flagged it instead of writing notes from bad audio. |
+| `granola-crm-scan` | Reading calls, logging them and spotting promises all work. ChatGPT had no Google Sheets connector, so keep the CRM as a CSV there. Gmail drafts work if Gmail is connected. |
+
+The ChatGPT runs were read-only trials: they produced the notes and CRM rows but didn't save files or create drafts. Gemini hasn't been tried yet.
+
+To set one up:
 
 1. Connect Granola to your assistant. For the CRM scan, also connect Google Sheets and Gmail.
 2. Create a custom GPT (ChatGPT) or a Gem (Gemini), and paste the body of a skill's `SKILL.md` into its instructions. Leave out the `---` header block at the top.

@@ -37,6 +37,8 @@ A missing source is normal. A lecture with only handwriting still gets a note.
 
 **Check that the recording covers the whole class.** Recordings often start late or cut out, and a partial transcript produces a note that looks complete. Lecture speech runs at roughly 130–150 words per minute, so a 75-minute class should produce about 9,000–11,000 words. If it's well short of that, work out which end is missing and say so in the note, for example: "Recording covers ~12 min of a 75-min class; the opening is missing."
 
+Length isn't the only problem. If the transcript is full-length but fragmented (broken sentences, long garbled stretches), flag the recording as unreliable at the top of the note and keep the note to what's clearly said. Don't fill gaps from the Granola summary or from general knowledge of the topic.
+
 **Handwritten notes (optional).** If a backup folder is set, look for PDFs whose filename includes the course name or that were modified on the class date. Read them as images so you can see diagrams, arrows, boxes and stars. Anything the student boxed or starred mattered to them in the moment.
 
 **The user's own comments.** Include whatever they typed in the request and any attached slides or readings. Their comments are the most valuable input per word, so never drop them or flatten them into generic phrasing.
