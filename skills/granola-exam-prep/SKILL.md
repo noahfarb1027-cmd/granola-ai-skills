@@ -37,7 +37,10 @@ The user may also attach a syllabus, a review sheet or past exams. Treat a revie
 
 1. `search_meetings` in the course folder across the date range, following `next_cursor` until done.
 2. For each lecture, get `get_meetings` (summary) and `get_meeting_transcript` (the professor's exact words). If saved `granola-lecture-notes` files exist for the course, read those too: they already hold the user's handwriting and exam flags.
-3. **Check every recording.** A transcript that is much shorter than the class (roughly 130–150 spoken words a minute) or full of garbled stretches is unreliable. List those lectures in the kit's coverage note so the user knows what's thin, and don't fill the gap from general knowledge.
+3. **Find the course rules first.** Search the first lecture or two for what the professor said about the exam: whether it's cumulative, its format, and where past exams live. A "final covers only post-midterm material" line changes the whole kit.
+4. **Check every recording.** A transcript that is much shorter than the class (roughly 130–150 spoken words a minute) or full of garbled stretches is unreliable. List those lectures in the kit's coverage note so the user knows what's thin, and don't fill the gap from general knowledge.
+
+**Flag likely mishearings.** Transcripts and Granola summaries garble names, places and years, like an author's name, a city, or a law's date. Don't silently correct them, and don't silently copy them. List each one in a "Check against the slides" box at the top of the study guide, with what the transcript says and why it looks wrong.
 
 ## Step 4 — Weight the topics
 
