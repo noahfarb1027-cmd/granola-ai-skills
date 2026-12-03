@@ -1,8 +1,10 @@
-# Granola × Claude skills
+# Skills for Granola
 
 Four Claude skills that turn your [Granola](https://granola.ai) meetings into actions: a CRM that updates itself, a playbook of the advice people give you, team meeting notes with owners on every action item, and lecture notes you'll actually study from.
 
-They connect to Granola through its MCP connector, so the assistant can read your meetings and then act on them in other tools. They work in the regular Claude app (web, desktop, mobile) as well as Claude Code.
+They connect to Granola through its MCP connector, so your AI assistant can read your meetings and then act on them in other tools.
+
+**Tested in:** Claude (app and Claude Code), all four skills. ChatGPT: `granola-advice-library` (the others are untested there so far).
 
 | Skill | What it does |
 |---|---|
@@ -16,7 +18,7 @@ They connect to Granola through its MCP connector, so the assistant can read you
 ## What you need
 
 - A Granola account, with meetings filed into folders (for example `Networking`, or one folder per class)
-- Claude, with the **Granola** connector turned on
+- Claude (or ChatGPT, see below), with the **Granola** connector turned on
 - Optional: Google Sheets and Gmail connectors (CRM scan), and a calendar connector (lecture notes)
 
 ## Install
@@ -27,9 +29,9 @@ They connect to Granola through its MCP connector, so the assistant can read you
 
 Then just ask, for example: "scan my Granola into my CRM", "what advice have I gotten about cold email?", "catch up on my Product folder", or "write up today's econ lecture".
 
-## Using ChatGPT or Gemini? (being tested)
+## Using ChatGPT or Gemini?
 
-Granola's MCP also connects to other assistants, and these skills are plain-English instructions, so they should mostly carry over. I haven't confirmed that yet, so treat this as experimental:
+Granola's MCP also connects to other assistants, and these skills are plain-English instructions. `granola-advice-library` has been tested in ChatGPT and works. The other skills should carry over too, but they haven't been tested there yet:
 
 1. Connect Granola to your assistant. For the CRM scan, also connect Google Sheets and Gmail.
 2. Create a custom GPT (ChatGPT) or a Gem (Gemini), and paste the body of a skill's `SKILL.md` into its instructions. Leave out the `---` header block at the top.
