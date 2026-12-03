@@ -1,10 +1,10 @@
 # Skills for Granola
 
-Four Claude skills that turn your [Granola](https://granola.ai) meetings into actions: a CRM that updates itself, a playbook of the advice people give you, team meeting notes with owners on every action item, and lecture notes you'll actually study from.
+Four AI skills that turn your [Granola](https://granola.ai) meetings into actions: a CRM that updates itself, a playbook of the advice people give you, team meeting notes with owners on every action item, and lecture notes you'll actually study from.
 
 They connect to Granola through its MCP connector, so your AI assistant can read your meetings and then act on them in other tools.
 
-**Tested in:** Claude (app and Claude Code), all four skills. ChatGPT: `granola-advice-library` (the others are untested there so far).
+**Where they run:** built for and used daily in Claude (app and Claude Code). Also tested in ChatGPT: `granola-advice-library` (the others are untested there so far).
 
 | Skill | What it does |
 |---|---|
