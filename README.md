@@ -27,6 +27,17 @@ They connect to Granola through Claude's Granola connector (MCP), so Claude can 
 
 Then just ask, for example: "scan my Granola into my CRM", "what advice have I gotten about cold email?", "catch up on my Product folder", or "write up today's econ lecture".
 
+## Using ChatGPT or Gemini? (being tested)
+
+Granola's MCP also connects to other assistants, and these skills are plain-English instructions, so they should mostly carry over. I haven't confirmed that yet, so treat this as experimental:
+
+1. Connect Granola to your assistant. For the CRM scan, also connect Google Sheets and Gmail.
+2. Create a custom GPT (ChatGPT) or a Gem (Gemini), and paste the body of a skill's `SKILL.md` into its instructions. Leave out the `---` header block at the top.
+3. Fill in the **Settings** table before you paste.
+4. Skip the lines about loading tools with "ToolSearch". Those are Claude-specific, and other assistants can ignore them.
+
+Scheduled weekly runs and Gmail drafts depend on what your assistant supports. If you try this, open an issue and say what worked and what didn't.
+
 ## Run it weekly
 
 The CRM scan works best on a schedule. Ask Claude to set up a weekly scheduled task that runs `granola-crm-scan`, for example on Sunday night, before you plan the week.
