@@ -1,0 +1,48 @@
+# Granola × Claude skills
+
+Four Claude skills that turn your [Granola](https://granola.ai) meetings into actions: a CRM that updates itself, a playbook of the advice people give you, team meeting notes with owners on every action item, and lecture notes you'll actually study from.
+
+They connect to Granola through Claude's Granola connector (MCP), so Claude can read your meetings and then act on them in other tools.
+
+| Skill | What it does |
+|---|---|
+| [`granola-crm-scan`](skills/granola-crm-scan/SKILL.md) | Reads your networking calls and updates your CRM (a Google Sheet or CSV): logs each call, adds new people, flags promises you owe, and drafts thank-yous in Gmail. Can run weekly on a schedule. |
+| [`advice-library`](skills/advice-library/SKILL.md) | Collects the advice from your calls into one doc grouped by theme, with a section at the top for advice several people gave you independently. |
+| [`granola-folder-notes`](skills/granola-folder-notes/SKILL.md) | Point it at any Granola folder and every meeting becomes a clean note: TL;DR, decisions, action items with owners, and the transcript. |
+| [`lecture-notes`](skills/lecture-notes/SKILL.md) | Turns a class recording, any handwritten notes, and your own comments into one study note per lecture, and keeps each course's exam flags and open questions up to date. |
+
+**Not using Claude?** [`recipes/`](recipes/README.md) has lite versions you can paste into Granola Chat as Recipes.
+
+## What you need
+
+- A Granola account, with meetings filed into folders (for example `Networking`, or one folder per class)
+- Claude, with the **Granola** connector turned on
+- Optional: Google Sheets and Gmail connectors (CRM scan), and a calendar connector (lecture notes)
+
+## Install
+
+**Claude app:** download a skill's folder, zip it, and add it in Claude's skills settings. Then open the skill's `SKILL.md`, fill in the **Settings** table at the top, and save it.
+
+**Claude Code:** copy the skill folder into `~/.claude/skills/`.
+
+Then just ask, for example: "scan my Granola into my CRM", "what advice have I gotten about cold email?", "catch up on my Product folder", or "write up today's econ lecture".
+
+## Run it weekly
+
+The CRM scan works best on a schedule. Ask Claude to set up a weekly scheduled task that runs `granola-crm-scan`, for example on Sunday night, before you plan the week.
+
+## Rules the skills follow
+
+- **Nothing invented.** Every name, quote and action item traces back to a Granola note, a transcript, or your own email. Blank is better than a guess.
+- **Drafts only.** The CRM scan creates Gmail drafts and never sends anything.
+- **Exact quotes stay exact.** If a transcript line is garbled, the skill writes `NONE` instead of cleaning it up.
+
+## Why I built this
+
+I'm a college student who runs most of my week through Granola: coffee chats, startup work and classes. Granola captures the conversations, and these skills make sure something actually happens after each one.
+
+— [Noah Farb](https://noahfarb.com)
+
+## License
+
+MIT
