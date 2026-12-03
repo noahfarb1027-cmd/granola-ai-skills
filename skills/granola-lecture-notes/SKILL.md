@@ -1,5 +1,5 @@
 ---
-name: lecture-notes
+name: granola-lecture-notes
 description: Turn a class recorded in Granola, plus any handwritten notes and your own comments, into one dated study note per lecture, and keep each course's index, exam flags and open questions up to date. Use when the user mentions a class, lecture, seminar, professor or course code and wants it written up, saved or caught up on.
 ---
 

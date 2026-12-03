@@ -2,14 +2,14 @@
 
 Four Claude skills that turn your [Granola](https://granola.ai) meetings into actions: a CRM that updates itself, a playbook of the advice people give you, team meeting notes with owners on every action item, and lecture notes you'll actually study from.
 
-They connect to Granola through Claude's Granola connector (MCP), so Claude can read your meetings and then act on them in other tools.
+They connect to Granola through its MCP connector, so the assistant can read your meetings and then act on them in other tools. They work in the regular Claude app (web, desktop, mobile) as well as Claude Code.
 
 | Skill | What it does |
 |---|---|
 | [`granola-crm-scan`](skills/granola-crm-scan/SKILL.md) | Reads your networking calls and updates your CRM (a Google Sheet or CSV): logs each call, adds new people, flags promises you owe, and drafts thank-yous in Gmail. Can run weekly on a schedule. |
-| [`advice-library`](skills/advice-library/SKILL.md) | Collects the advice from your calls into one doc grouped by theme, with a section at the top for advice several people gave you independently. |
+| [`granola-advice-library`](skills/granola-advice-library/SKILL.md) | Collects the advice from your calls into one doc grouped by theme, with a section at the top for advice several people gave you independently. |
 | [`granola-folder-notes`](skills/granola-folder-notes/SKILL.md) | Point it at any Granola folder and every meeting becomes a clean note: TL;DR, decisions, action items with owners, and the transcript. |
-| [`lecture-notes`](skills/lecture-notes/SKILL.md) | Turns a class recording, any handwritten notes, and your own comments into one study note per lecture, and keeps each course's exam flags and open questions up to date. |
+| [`granola-lecture-notes`](skills/granola-lecture-notes/SKILL.md) | Turns a class recording, any handwritten notes, and your own comments into one study note per lecture, and keeps each course's exam flags and open questions up to date. |
 
 **Not using Claude?** [`recipes/`](recipes/README.md) has lite versions you can paste into Granola Chat as Recipes.
 

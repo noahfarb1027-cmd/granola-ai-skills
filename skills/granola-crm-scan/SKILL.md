@@ -100,4 +100,4 @@ Keep it short:
 
 ## Pairs well with
 
-The `advice-library` skill. Run it on the same meetings to collect the advice from these calls into one playbook.
+The `granola-advice-library` skill. Run it on the same meetings to collect the advice from these calls into one playbook.

@@ -1,6 +1,6 @@
 ---
-name: advice-library
-description: Pull the advice people give you on Granola-recorded calls into one running playbook grouped by theme, showing where several advisors agree. Use for "/advice-library", "add this call's advice to my library", or "what advice have I gotten about X".
+name: granola-advice-library
+description: Pull the advice people give you on Granola-recorded calls into one running playbook grouped by theme, showing where several advisors agree. Use for "/granola-advice-library", "add this call's advice to my library", or "what advice have I gotten about X".
 ---
 
 # Advice library
