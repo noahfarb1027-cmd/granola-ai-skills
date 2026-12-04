@@ -25,7 +25,7 @@ Load the Granola tools in one ToolSearch: `search_meetings`, `get_meetings`, `ge
 
 ## Step 2 — Get the session
 
-The meeting the user names, or the latest in the folder. On the user's own recordings, the Microphone channel is the user (the teacher); everyone else is a student.
+The meeting the user names, or the latest in the folder. On the user's own recordings, the Microphone channel is the user (the teacher); everyone else is a student. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 
 ## Step 3 — Pull out
 

@@ -24,7 +24,7 @@ Load the Granola tools in one ToolSearch: `search_meetings`, `get_meetings`, `ge
 
 ## Step 2 — Get the session
 
-The meeting the user names, or the latest in the course folder. Get the full transcript. On the user's own recordings, the Microphone channel is the user. Ask which readings the session covered if the transcript doesn't say.
+The meeting the user names, or the latest in the course folder. Get the full transcript. On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing. Ask which readings the session covered if the transcript doesn't say.
 
 ## Step 3 — Map the argument
 

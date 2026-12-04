@@ -26,7 +26,7 @@ Load the Granola tools in one ToolSearch: `search_meetings`, `get_meetings`, `ge
 
 ## Step 2 — Get the session
 
-The meeting the user names, or the latest in the practice folder. On the user's own recordings, the Microphone channel is the user and the other channel is the partner or tutor.
+The meeting the user names, or the latest in the practice folder. On the user's own recordings, the Microphone channel is the user and the other channel is the partner or tutor. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 
 ## Step 3 — Pull out
 

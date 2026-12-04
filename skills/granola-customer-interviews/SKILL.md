@@ -29,7 +29,7 @@ New interviews in the folder since the last run (the synthesis keeps a list of p
 
 ## Step 3 — Pull out, per interview
 
-From the full transcript (the interviewee is the non-Microphone channel on the user's recordings):
+From the full transcript (the interviewee is the non-Microphone channel on the user's recordings; in-person recordings may use "Speaker A/B" labels instead):
 - **Who:** segment and context, no full names in the synthesis (use "P7, student athlete")
 - **Current behavior:** what they actually do today, and the last time they did it. This beats opinions.
 - **Pains:** in their exact words, with how often and how much it hurts

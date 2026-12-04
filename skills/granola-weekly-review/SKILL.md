@@ -14,7 +14,7 @@ A student's week runs across classes, clubs, recruiting calls, a group project a
 | Setting | Example | Yours |
 |---|---|---|
 | Folders to include (or "all") | all | |
-| Folders to skip | `Personal`, `Health` | |
+| Folders to skip | `Personal`, `Health`, any test or practice folder | |
 | Week runs | Monday to Sunday | |
 | Where reviews go | `Weekly/YYYY-MM-DD-week.md`, or a Claude Project | |
 | Your own name and email addresses | `Sam`, `you@school.edu` | |
@@ -27,9 +27,9 @@ Load the Granola tools in one ToolSearch: `list_meeting_folders`, `search_meetin
 
 ## Step 2 — Gather the week
 
-1. `search_meetings` with `from_date` and `to_date` set to the week, following `next_cursor` until done. Drop meetings in skipped folders and meetings with empty notes.
+1. `search_meetings` with `from_date` and `to_date` set to the week, following `next_cursor` until done. Drop meetings in skipped folders and meetings with empty notes. Meetings with no folder still count: unfiled calls are often where promises hide.
 2. `get_meetings` in batches of up to 10 for summaries, attendees and links.
-3. For each meeting, `search_transcripts` for the user's commitments: "I'll", "I will", "I can send", "let me", "by Friday", "next week". On the user's own recordings, the Microphone channel is the user. Read the matching chunks with `get_meeting_transcript` before you count anything as a promise.
+3. For each meeting, `search_transcripts` for the user's commitments: "I'll", "I will", "I can send", "let me", "by Friday", "next week". On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing. Read the matching chunks with `get_meeting_transcript` before you count anything as a promise.
 4. If other skills keep running files (a club's `action-items.md`, a course's `exam-flags.md`), read them too, so the review doesn't repeat or contradict them.
 
 ## Step 3 — Sort what you found

@@ -28,7 +28,7 @@ Load the Granola tools in one ToolSearch: `list_meeting_folders`, `search_meetin
 For each folder, since the last run (the brag doc lists processed meetings) or for the period the user names:
 1. `get_meetings` for summaries.
 2. `search_transcripts` for evidence of doing, not planning: "shipped", "launched", "sold", "finished", "closed", "we got", "signed", "saved", "grew", "booked", "built", "I set up", numbers and percentages.
-3. Read the matching chunks with `get_meeting_transcript`. On the user's own recordings, the Microphone channel is the user. Count it only if:
+3. Read the matching chunks with `get_meeting_transcript`. On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing. Count it only if:
    - the user did it, or clearly led it (not just attended), and
    - it happened (past tense, or confirmed in a later meeting).
 

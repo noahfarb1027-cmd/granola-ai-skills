@@ -28,7 +28,7 @@ The meeting the user names, or the latest meeting in the course folder whose tit
 
 ## Step 3 — Pull the questions and answers
 
-Get the full transcript. On the user's own recordings, the Microphone channel is the user.
+Get the full transcript. On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 - Split the session into **question → answer** pairs. Include questions from other students if they're audible, labeled "another student asked".
 - Keep worked steps, formulas and the TA's exact wording for anything definitional.
 - If a whiteboard or screen share matters, view it with `get_meeting_attachment` and describe it.

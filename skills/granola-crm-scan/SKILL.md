@@ -53,7 +53,7 @@ Unfiled calls with people who are *not* in the CRM: don't process them. List the
 
 Use `get_meetings` for the summary, attendees and note link, then `get_meeting_transcript` for what was actually said. From those, work out:
 
-- **Who the other person is.** Use the attendee email first. For phone or in-person calls with no invite, take the name from the title or transcript and leave the email blank unless email confirms it. On the user's own recordings, the Microphone channel is the user. Don't decide who is speaking from "I" in the text.
+- **Who the other person is.** Use the attendee email first. For phone or in-person calls with no invite, take the name from the title or transcript and leave the email blank unless email confirms it. On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing. Don't decide who is speaking from "I" in the text.
 - **What they offered**: intros, a referral, forwarding something, a follow-up call.
 - **What the user promised**: "I'll send you…", "I'll have it by Friday". Only the user's own promises.
 - **One quotable line**: something substantive they said, copied exactly from the transcript. Choose advice or an offer, not small talk. If the line is garbled, write `NONE` instead of tidying it up.

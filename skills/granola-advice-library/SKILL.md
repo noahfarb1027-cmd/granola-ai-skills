@@ -31,7 +31,7 @@ Read the library. Its last section, **Processed meetings**, lists every Granola 
 
 ## Step 3 — Pull the advice
 
-Read the summary with `get_meetings` to find the advice sections, then the transcript with `get_meeting_transcript` to confirm who said what and what they meant. On the user's own recordings, the Microphone channel is the user; the advice comes from the other side.
+Read the summary with `get_meetings` to find the advice sections, then the transcript with `get_meeting_transcript` to confirm who said what and what they meant. On the user's own recordings, the Microphone channel is the user; the advice comes from the other side. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 
 For each real piece of advice, capture:
 - **The advice**, in your own words, as one concrete, actionable line. "Build something for the company before you interview" is good; "be proactive" is too vague to act on.

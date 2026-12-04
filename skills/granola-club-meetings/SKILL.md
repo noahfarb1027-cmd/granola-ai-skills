@@ -76,7 +76,7 @@ Load the Granola tools in one ToolSearch: `list_meeting_folders`, `search_meetin
 ```
 
 Rules that matter:
-- **Every action item has an owner.** Listen for "I'll…", "can you…", "[name] will…". If it's unclear, write **Unassigned** rather than guessing. On the user's own recordings, the Microphone channel is the user.
+- **Every action item has an owner.** Listen for "I'll…", "can you…", "[name] will…". If it's unclear, write **Unassigned** rather than guessing. On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 - **A decision is not a discussion.** "We talked about a $10 ticket price" is discussion. "We're charging $10" is a decision.
 - **Use real dates.** Turn "by Friday" into the actual date, counted from the meeting date.
 - **Drop empty sections** instead of padding them.

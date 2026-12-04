@@ -26,7 +26,7 @@ Load the Granola tools in one ToolSearch: `search_meetings`, `get_meetings`, `ge
 
 ## Step 2 — Find every conversation about the firm
 
-- `search_meetings` with the firm as `participant` (matches names, companies and email domains), then as a `query`.
+- `search_meetings` with the firm as `participant` (matches names, companies and email domains), then as a `query` and as `keywords` on titles. Calls with alumni often have no calendar invite from the firm's domain, so the participant search alone misses most of them.
 - `search_transcripts` for the firm's name and nicknames (GS, MS, JPM, BCG, "the Firm") to catch calls where it came up in passing.
 - Include info sessions, coffee chats, superday debriefs and alumni calls.
 

@@ -24,7 +24,7 @@ Load the Granola tools in one ToolSearch: `list_meeting_folders`, `search_meetin
 
 ## Mode 1 — Write up a meeting
 
-1. Find the meeting the user names, or the latest one in that advisor's folder. Get the summary and the full transcript. On the user's own recordings, the Microphone channel is the user.
+1. Find the meeting the user names, or the latest one in that advisor's folder. Get the summary and the full transcript. On the user's own recordings, the Microphone channel is the user. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 2. Read the existing log first, so you know which next steps were open going into this meeting.
 3. Extract:
    - **Feedback**, sorted into *must change*, *suggested* and *praise*. Quote the advisor on anything they framed as a requirement.

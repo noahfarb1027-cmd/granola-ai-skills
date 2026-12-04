@@ -70,7 +70,7 @@ Read the story bank first and match a story to each likely question. Flag questi
 
 ### 1. Find the interview
 
-The meeting the user names, or the most recent meeting in the mock-interviews folder. Get the full transcript. On the user's own recordings, the Microphone channel is the user; the other channel is the interviewer.
+The meeting the user names, or the most recent meeting in the mock-interviews folder. Get the full transcript. On the user's own recordings, the Microphone channel is the user; the other channel is the interviewer. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 
 ### 2. Split it into question-and-answer pairs
 

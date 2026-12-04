@@ -26,8 +26,8 @@ Load the Granola tools in one ToolSearch: `search_meetings`, `get_meetings`, `ge
 
 ## Mode 1 — Weekly update (run Friday)
 
-1. Get every meeting in the folder this week, plus meetings with the manager anywhere.
-2. From transcripts (Microphone = the user), pull:
+1. Get every meeting in the folder this week, plus meetings anywhere whose title or attendees name the company or the manager. Internship meetings are often unfiled or filed in the wrong folder.
+2. From transcripts (Microphone = the user; on phone or in-person recordings with "Speaker A/B" labels, work out who is who from context, and say so if you can't), pull:
    - **Asks:** what the manager or team asked the user to do, with the date and any deadline
    - **Done:** asks the user finished, confirmed in a later meeting or by the user
    - **Feedback:** anything evaluative, quoted ("this deck is too long", "great call with the customer")
@@ -78,3 +78,4 @@ From the whole log:
 - **Your company's rules first.** Many companies don't allow recording meetings or putting work data into outside AI tools. Check before you record, and follow the confidentiality setting.
 - Drafts only. Never post to Slack or email for the user.
 - Feedback is quoted, never softened or sharpened.
+- Granola's summaries sometimes mishear names (one test run turned a teammate named Claudia into "Claude"). Check names against the attendee list and transcript before writing them into an update.

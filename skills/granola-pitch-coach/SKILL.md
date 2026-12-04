@@ -26,13 +26,13 @@ Load the Granola tools in one ToolSearch: `search_meetings`, `get_meetings`, `ge
 
 ## Step 2 — Get the run
 
-The meeting the user names, or the latest in the practice folder. On the user's own recordings, the Microphone channel is the user; ignore other voices unless it's a Q&A practice.
+The meeting the user names, or the latest in the practice folder. On the user's own recordings, the Microphone channel is the user; ignore other voices unless it's a Q&A practice. Phone and in-person recordings often label speakers "Speaker A", "Speaker B" instead; if you can't tell which one is the user, say so rather than guessing.
 
 ## Step 3 — Measure
 
-- **Length:** first to last timestamp, against the time limit
-- **Pace:** the user's words divided by minutes. Flag stretches much faster than the target, which usually means nerves.
-- **Fillers:** count each one from Settings, total and per minute. Quote the worst 30-second stretch.
+- **Length:** from the first timestamp to the meeting's end time. If there's no end time, add an estimate for the last block (its words ÷ 2.5 per second); the last timestamp alone undercounts.
+- **Pace:** the user's words divided by minutes, overall and per block (words in a block ÷ seconds until the next timestamp). Long pauses drag the overall number down, so report the fastest stretch too. Flag stretches much faster than the target, which usually means nerves.
+- **Fillers:** count each one from Settings, total and per minute. Only count filler uses: "like" in "something like a hundred" or "so" in "so that we can" is not a filler. Quote the worst 30-second stretch.
 - **Key points:** for each one, hit / partly / missed, with the timestamp and the sentence that covers it
 - **Structure:** does the opening say what the talk is about within 30 seconds? Is there a clear close, or does it trail off ("so yeah, that's it")?
 - **Long sentences:** any over ~40 words, quoted. Those are where listeners get lost.
