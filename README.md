@@ -1,6 +1,6 @@
 # Skills for Granola
 
-Thirteen AI skills that turn a student's [Granola](https://granola.ai) recordings into the work that comes after: study notes, exam prep and seminar maps for class; a CRM, an advice playbook, interview coaching and firm profiles for recruiting; minutes and customer research for clubs and startups; and one weekly review that ties it all together.
+Nineteen AI skills that turn a student's [Granola](https://granola.ai) recordings into the work that comes after: study notes, exam prep and language practice for class; a CRM, interview coaching, firm profiles and resume bullets for recruiting; weekly updates and presentation coaching for internships and teaching; minutes, customer research and event recaps for clubs and startups; and one weekly review that ties it all together.
 
 They connect to Granola through its MCP connector, so your AI assistant can read your meetings and then act on them in other tools.
 
@@ -15,13 +15,19 @@ They connect to Granola through its MCP connector, so your AI assistant can read
 | | [`granola-office-hours`](skills/granola-office-hours/SKILL.md) | Logs every question and answer from office hours, TA sessions and study groups, catches exam hints, and resolves the course's open questions. |
 | | [`granola-seminar-discussions`](skills/granola-seminar-discussions/SKILL.md) | Maps a seminar or reading discussion: the question, who argued what, the evidence cited, and possible paper theses. |
 | | [`granola-advisor-meetings`](skills/granola-advisor-meetings/SKILL.md) | Keeps a running log for thesis, research and mentor one-on-ones, so each meeting starts where the last ended, and preps you for the next one. |
+| | [`granola-language-practice`](skills/granola-language-practice/SKILL.md) | Logs corrections from language-exchange and tutoring sessions, tracks the mistakes you keep making, and turns new words into flashcards. |
 | **Recruit** | [`granola-crm-scan`](skills/granola-crm-scan/SKILL.md) | Reads your networking calls and updates your CRM (a Google Sheet or CSV): logs each call, adds new people, flags promises you owe, and drafts thank-yous in Gmail. Can run weekly on a schedule. |
 | | [`granola-advice-library`](skills/granola-advice-library/SKILL.md) | Collects the advice from your calls into one doc grouped by theme, with a section at the top for advice several people gave you independently. |
 | | [`granola-interview-coach`](skills/granola-interview-coach/SKILL.md) | Preps you for an interview from everything your calls taught you about the firm, then scores your mock-interview answers and builds a bank of your best stories. |
 | | [`granola-career-fair`](skills/granola-career-fair/SKILL.md) | Splits a recorded career fair or info session into one entry per company (who you met, what they look for, deadlines) and drafts the follow-ups. |
 | | [`granola-recruiting-sessions`](skills/granola-recruiting-sessions/SKILL.md) | For banking, consulting, HR and rotational programs: one profile per firm with the people you met, the timeline, and "why us" points backed by real conversations. |
+| | [`granola-resume-builder`](skills/granola-resume-builder/SKILL.md) | Finds what you actually did in your meetings and turns it into a brag doc and resume bullets with real numbers, each linked to the meeting that proves it. |
+| **Work** | [`granola-internship-manager`](skills/granola-internship-manager/SKILL.md) | Turns internship standups and 1:1s into a Friday update for your manager, tracks every ask and piece of feedback, and builds your end-of-summer summary. |
+| | [`granola-pitch-coach`](skills/granola-pitch-coach/SKILL.md) | Scores a recorded practice run of a presentation, pitch or case: time, pace, filler words, and which key points you hit or missed. |
+| | [`granola-ta-tutor`](skills/granola-ta-tutor/SKILL.md) | For TAs and tutors: logs what students struggled with, the promises you made, and drafts a weekly note to the professor, with no students named. |
 | **Lead & build** | [`granola-club-meetings`](skills/granola-club-meetings/SKILL.md) | Turns club, group-project or any folder's meetings into minutes with owners, a recap to send members, a running to-do list, a contribution log for group projects, and an end-of-year officer handoff doc. |
 | | [`granola-customer-interviews`](skills/granola-customer-interviews/SKILL.md) | For student founders: a running synthesis of user interviews, with pains in customers' own words, patterns counted, and an assumptions scorecard. |
+| | [`granola-speaker-events`](skills/granola-speaker-events/SKILL.md) | Turns a guest lecture, panel or club speaker event into takeaways and best Q&A, plus a thank-you draft and an optional recap post. |
 | **Every week** | [`granola-weekly-review`](skills/granola-weekly-review/SKILL.md) | Reads every folder from the past week and gives you one page: what you promised, who you owe a reply, what's due next week, and what fell through the cracks. |
 
 **Not using Claude?** [`recipes/`](recipes/README.md) has lite versions you can paste into Granola Chat as Recipes.
@@ -39,7 +45,7 @@ They connect to Granola through its MCP connector, so your AI assistant can read
 
 **Claude Code:** copy the skill folder into `~/.claude/skills/`.
 
-Then just ask, for example: "scan my Granola into my CRM", "what advice have I gotten about cold email?", "write up today's econ lecture", "make me flashcards for my micro midterm", "prep me for my Ramp interview", "write up our e-board meeting", "log today's office hours", "write up the career fair", "what do I know about Bain?", "synthesize my user interviews", or "review my week".
+Then just ask, for example: "scan my Granola into my CRM", "what advice have I gotten about cold email?", "write up today's econ lecture", "make me flashcards for my micro midterm", "prep me for my Ramp interview", "write up our e-board meeting", "log today's office hours", "write up the career fair", "what do I know about Bain?", "synthesize my user interviews", "update my brag doc", "write my weekly update for my manager", "score my practice pitch", "log my Spanish session", or "review my week".
 
 ## Using ChatGPT or Gemini?
 

@@ -62,3 +62,27 @@ Each section below is one Recipe. Copy the text under the heading.
 ## Week → one-page review
 
 > Look at my meetings from this week. List every commitment I made, with the exact words, who it was to and the due date; anyone I said I'd get back to; deadlines and events coming up next week; and open questions nobody answered. Put the 3–5 most urgent items at the top.
+
+## Meetings → resume bullets
+
+> From these meetings, list only things I actually did or led that already happened, with any numbers exactly as said and any praise quoted with who said it. Then write 3–5 resume bullets: strong verb, result, then how, one number each, under two lines. Don't invent numbers; list the bullets that need one.
+
+## Internship week → update for my manager
+
+> From this week's meetings, list what my manager or team asked me to do, what I finished, feedback I got (quoted), and what I'm blocked on. Then draft a Friday update in five bullets: Done (results first), Next week, and Need from you.
+
+## Practice run → feedback
+
+> This is a practice run of a presentation. My key points were: [list]. Time limit: [x] minutes. Tell me the length, roughly how many filler words I used (um, uh, like, you know, so) and the worst stretch, which key points I hit (quote the sentence) or missed, and the three things to fix first.
+
+## Speaker event → takeaways and thank-you
+
+> Write up this talk: the speaker's main idea in one line, 3–6 specific takeaways with short exact quotes, the best 2–3 audience questions and answers, and any resources they named. Then draft a short thank-you that mentions one specific moment from the talk.
+
+## Language session → corrections and flashcards
+
+> This was a conversation practice session. List every correction my partner made (what I said → what they said), words I asked for or switched to English for, and new expressions. Then make flashcards as "front | back" with an example sentence. Skip lines that look like transcription errors.
+
+## Section → teaching log
+
+> I'm the TA in this recording. List the questions students asked, grouped by topic with counts, where they got lost, any misconceptions stated confidently, and anything I promised to do. Don't name students.
