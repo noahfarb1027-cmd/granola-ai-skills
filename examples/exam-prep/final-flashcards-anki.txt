@@ -1,0 +1,57 @@
+#separator:tab
+#html:false
+#tags column:3
+CAFE stands for…	Corporate Average Fuel Economy; set at the fleet level, split into passenger cars and light trucks	high
+CAFE credits	Fleets that beat the standard can bank surplus or sell it to fleets that miss	high
+Obama CAFE target	54.5 mpg by 2025	high
+Trump 2 CAFE changes	35 mpg by 2031; credit trading removed; penalty cut from $14 to $0	high
+Why a $0 CAFE penalty guts the rule	Missing the standard costs nothing, so firms have no reason to comply	high
+Rebound effect	Efficiency lowers cost per mile → people drive more, offsetting part of the gain	high
+Light-truck classification gaming	SUVs/pickups lobbied into laxer 'light truck' category; fleet now ~30% cars / ~70% light trucks	high
+Safety cost of car–truck weight gap	Truck frame overrides sedan crumple zone → more fatal crashes; trucks now need a second lower bumper	high
+Tesla ZEV credit sales, 2020	Over $1.6 billion; credits were why Tesla became profitable	high
+Effect of tighter CAFE on R&D	Tighter standards increase fuel-efficiency R&D; higher gas prices do too	high
+Clean Air Act timeline	1963 (left to states) → 1970 amendments federalized it because pollution crosses borders	high
+Safety standard vs. efficiency standard	Safety: meet the level regardless of cost (clean air as a right). Efficiency: set by weighing costs vs. benefits	high
+Six criteria pollutants	Lead, CO, particulate matter, SO₂, NOₓ, tropospheric ozone	high
+NAAQS	National Ambient Air Quality Standards, the federal air quality levels	high
+Non-attainment district	An area violating NAAQS; faces stricter regulation until compliant	high
+BAT's two perverse incentives	No incentive to innovate beyond BAT; firms avoid plant modifications that trigger review	high
+Greenstone Clean Air Act result	About 1,300 fewer infant deaths in 1972, using the attainment cutoff as a natural experiment	high
+Value of statistical life (lecture range)	About $7–14 million	high
+Southern California ozone	Never met the 70 ppb standard, yet air quality improved dramatically	medium
+Chevron deference	When a statute is vague, the agency interprets it; overturned in 2024 for future rules — now judges decide	high
+State Implementation Plan (SIP)	How a state will meet federal standards; can be stricter, never laxer	high
+California waiver	Lets California set stricter rules; other states can opt in; Trump admin seeking to end it	high
+Race to the bottom	States weaken rules to attract firms — the risk of environmental federalism	high
+Revolving door	Movement between regulated industry and regulator; pro: expertise, con: capture	high
+Three regulatory reforms	Corporatist regulation; end tax deductibility of lobbying; federalism	medium
+City and County of San Francisco v. EPA (2025)	EPA can regulate what a city discharges, not downstream consequences	high
+Clean Water Act coverage	Discharges from a point source into navigable waters	high
+Point source	An identifiable discharge location, e.g. a pipe	high
+Clean Water Act gaps	Agricultural runoff (non-point), groundwater, unconnected wetlands, stormwater/erosion	high
+Sackett v. EPA	'Waters' = streams, rivers, lakes, oceans; wetlands protected only if continuously surface-connected	high
+Hill (2018) fracking result	Worse birth outcomes near active wells; not before drilling; not via drinking water — likely diesel trucks/noise	high
+ESA's distinction	Only US law focused on ecological sustainability; originally no cost test	high
+TVA v. Hill (1978)	Dam halted for the snail darter; Congress created the 'God Squad' override	high
+1995 'taking' ruling	Harming listed species' habitat counts as taking → ESA protects land, not just animals	high
+ESA 'all stick, no carrot'	Penalizes landowners for harming habitat with no compensation; ~75% of species on private land	high
+ESA perverse incentive	Remove habitat or species before discovery (e.g., harvest timber before old growth forms)	high
+WTP for species tracks…	Charisma (big, front-facing eyes), not ecological importance	medium
+Incentive-based regulation risk	Pollution can concentrate in already-burdened areas (environmental justice); harder to monitor	high
+SO₂ cap-and-trade cost	About $3 billion per year, with dramatic emissions cuts	high
+Carbon tax regressivity	High-income households emit ~3× more, but low-income households bear a disproportionate burden	high
+EVs and sprawl (class view)	Lower financial and psychological cost of driving → more sprawl	low
+Ecological footprint threshold	About 2.1 hectares per person	high
+What GDP misses	Non-market goods, cost of fighting externalities (broken window), natural-capital depreciation, distribution	high
+Net National Welfare	GDP adjusted for non-market goods, unused capital, externality costs, depreciation; allows natural capital → consumption	high
+Inclusive Wealth	Tracks manufactured, social, human, natural capital; sustainable if total doesn't fall; capital-to-capital only	high
+Weak sustainability	Capital types are substitutable (e.g., trees → school can be a net gain)	high
+Becker quantity-quality model	As child mortality falls and returns to skill rise, families have fewer kids and invest more in each	medium
+Green paradox	Gradual climate policy pushes fossil owners to extract faster now ('use it or lose it')	medium
+Why the UAE left OPEC (lecture's reading)	Expects oil to lose value as alternatives scale; sell more now	medium
+Avoidance behavior (zoo study)	Air-quality alerts cut visits day 1, less day 2, none by day 3	medium
+Heat mortality and AC	Hot-day deaths far lower in 1980s–90s than 1930s–50s; air conditioning explains it	medium
+CERCLA nickname	Superfund — hazardous waste production, disposal and cleanup	medium
+Joint and several liability	Any one responsible party can be sued for the full cleanup, then sue others to share	medium
+VW Dieselgate	Software detected emissions tests and cheated; resisting regulation escalated into fraud	medium

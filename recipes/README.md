@@ -34,3 +34,31 @@ Each section below is one Recipe. Copy the text under the heading.
 
 > Write a recap of this meeting to paste into our club group chat, under 120 words: what we decided, upcoming dates, and what members need to do. Leave out internal debate and anything said off the record. Then list every action item with its owner (write "Unassigned" if unclear).
 
+
+## Office hours → Q&A log
+
+> This was office hours. List every question that was asked, with the answer given, in steps if it was worked through. Quote anything that sounded like an exam hint ("this would be on the exam", "you won't need to derive this"). Note any corrections to the slides or policy announcements. If an answer was cut off, say so instead of finishing it.
+
+## Seminar → argument map
+
+> Map this discussion: the main question in one line, each position someone took with their reasoning and the evidence they cited, where the professor pushed back, and what was left unresolved. Don't name classmates; write "a classmate". End with two possible paper theses built only from points raised here.
+
+## Advisor meeting → log entry
+
+> Write this advisor meeting up as: feedback (split into must change, suggested, and praise, quoting anything framed as a requirement), decisions actually made, next steps with an owner and a real date for each, and any readings or people they suggested, named exactly.
+
+## Career fair → company list
+
+> This recording covers several conversations at a career fair. Split it by company. For each: who I talked to and their role (write "name unclear" if it is), roles they mentioned, what they said they look for in their own words, deadlines, one specific detail to mention in a follow-up, and what they asked me to do.
+
+## Info session → firm profile
+
+> This is a recruiting info session or coffee chat with a firm. List the people and their groups, what makes the firm different in their own words (skip generic lines like "great culture"), the recruiting timeline and interview format, and three "why this firm" points I could back up by naming who said what.
+
+## Customer interview → insights
+
+> This is a customer interview. Pull out: what they do today and the last time they did it, their pains in their exact words, what they use instead and what they pay, any price they stated (mark hypothetical answers as hypothetical), and their reaction to the idea, kept separate from their behavior. Flag any of my questions that were leading.
+
+## Week → one-page review
+
+> Look at my meetings from this week. List every commitment I made, with the exact words, who it was to and the due date; anyone I said I'd get back to; deadlines and events coming up next week; and open questions nobody answered. Put the 3–5 most urgent items at the top.

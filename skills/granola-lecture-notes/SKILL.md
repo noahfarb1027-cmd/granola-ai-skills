@@ -14,7 +14,7 @@ A good note does two things. It **synthesizes**, organizing the lecture by idea 
 | Setting | Example | Yours |
 |---|---|---|
 | Where course notes live | A local folder `Courses/`, or a Claude Project | |
-| Course list | `ECON 1110`, `HIST 1600` (one Granola folder per course, named the same) | |
+| Course list | `ECON 1110`, `HIST 2100` (one Granola folder per course, named the same) | |
 | Handwritten notes (optional) | Notability or GoodNotes auto-backup folder of PDFs | |
 | Calendar connected? | yes (used to find the exact class date and time) | |
 
